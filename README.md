@@ -110,6 +110,7 @@ Terminal++ is meant to grow via plugins, metadata, and developer tooling.
 ## 🧠 Future Ideas
 
 * Plugin system (`~/.terminalpp/plugins`)
+* C version
 * `dev build / dev run`
 * Project auto-detection
 * Error explanation commands
